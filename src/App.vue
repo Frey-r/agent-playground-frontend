@@ -1,9 +1,9 @@
 <template>
-  <div id="app" class="bg-background text-on-surface min-h-screen flex flex-col">
+  <div id="app" style="background-color: var(--color-background); color: var(--color-on-surface); min-height: 100vh; display: flex; flex-direction: column;">
     <TopNav />
-    <div class="flex flex-1 overflow-hidden">
+    <div style="display: flex; flex: 1; overflow: hidden;">
       <SideNav />
-      <main class="flex-1 pt-12 ml-16 relative">
+      <main style="flex: 1; padding-top: 48px; margin-left: 64px; position: relative; overflow: hidden;">
         <router-view />
       </main>
     </div>
